@@ -1,0 +1,31 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "outDir": "dist",
+        "rootDir": ".",
+        "strict": false,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "allowSyntheticDefaultImports": true
+    },
+    "include": [
+        "server.ts",
+        "server/**/*.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "src",
+        "components",
+        "vite.config.ts",
+        "api.ts",
+        "apiClient.ts",
+        "constants.ts",
+        "types.ts",
+        "utils/**/*.ts",
+        "hooks/**/*.ts"
+    ]
+}
